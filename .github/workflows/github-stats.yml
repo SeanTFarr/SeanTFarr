@@ -41,6 +41,38 @@ jobs:
           path: profile/pin-coffee.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Generate pin card - Crime_Predictions_In_Chicago
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: pin
+          options: username=SeanTFarr&repo=Crime_Predictions_In_Chicago
+          path: profile/pin-crime.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate pin card - MechaCar_Statistical_Analysis
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: pin
+          options: username=SeanTFarr&repo=MechaCar_Statistical_Analysis
+          path: profile/pin-mechacar.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate pin card - Amazon_Vine_Analysis
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: pin
+          options: username=SeanTFarr&repo=Amazon_Vine_Analysis
+          path: profile/pin-amazon.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate pin card - Mapping_Earthquakes
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: pin
+          options: username=SeanTFarr&repo=Mapping_Earthquakes
+          path: profile/pin-earthquakes.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
