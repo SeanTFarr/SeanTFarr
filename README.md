@@ -5,7 +5,7 @@
 
 ## ☕ A little about me...
 
-- was bitten by the data analytics bug a while back and hooked ever since
+- was bitten by the data analytics bug and have been hooked ever since
 - completed a Data Analytics and Visualization course at UCF
 - used those skills to step into a BI Developer Analyst role, building Power BI dashboards and automating workflows with Power Apps and Power Automate
 - love to learn new things 
@@ -15,15 +15,25 @@ More about me on my <a target="_blank" href="https://seantfarr.github.io/Portfol
 
 ## &#127836;My own projects
 
-[![Coffee Analysis](./profile/pin-coffee.svg)](https://github.com/SeanTFarr/Coffee_Analysis)
-[![Maven Market](./profile/pin-market.svg)](https://github.com/SeanTFarr/Maven_Market)
+[![Coffee Analysis](./profile/pin-coffee.svg)](https://github.com/SeanTFarr/Coffee_Analysis)  
+*Which countries lead the world in growing, drinking and trading coffee, and who is growing fastest? 30 years of ICO data in Python.*
+
+[![Maven Market](./profile/pin-market.svg)](https://github.com/SeanTFarr/Maven_Market)  
+*A Power BI report built from raw CSVs: shaping the data, building the model and writing DAX measures to find the top performers.*
 
 ## &#129355;My favorite projects from the Data Bootcamp
 
-[![Crime Predictions in Chicago](./profile/pin-crime.svg)](https://github.com/SeanTFarr/Crime_Predictions_In_Chicago)
-[![MechaCar Statistical Analysis](./profile/pin-mechacar.svg)](https://github.com/SeanTFarr/MechaCar_Statistical_Analysis)
-[![Amazon Vine Analysis](./profile/pin-amazon.svg)](https://github.com/SeanTFarr/Amazon_Vine_Analysis)
-[![Mapping Earthquakes](./profile/pin-earthquakes.svg)](https://github.com/SeanTFarr/Mapping_Earthquakes)
+[![Crime Predictions in Chicago](./profile/pin-crime.svg)](https://github.com/SeanTFarr/Crime_Predictions_In_Chicago)  
+*Team project: can weather conditions predict violent crime in Chicago? Machine learning in Python, with PostgreSQL, Tableau and a Dash dashboard.*
+
+[![MechaCar Statistical Analysis](./profile/pin-mechacar.svg)](https://github.com/SeanTFarr/MechaCar_Statistical_Analysis)  
+*Regression and t-tests in R to find what drives prototype MPG and whether suspension coil lots meet spec.*
+
+[![Amazon Vine Analysis](./profile/pin-amazon.svg)](https://github.com/SeanTFarr/Amazon_Vine_Analysis)  
+*Do paid Vine reviews get more 5-star ratings? A PySpark ETL into AWS RDS found they don't.*
+
+[![Mapping Earthquakes](./profile/pin-earthquakes.svg)](https://github.com/SeanTFarr/Mapping_Earthquakes)  
+*An interactive Leaflet and D3 map of the past week's earthquakes by magnitude, with tectonic plate boundaries.*
 
 
 ## 🔩 Technologies and Tools
