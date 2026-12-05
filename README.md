@@ -37,6 +37,8 @@ More about me on my <a target="_blank" href="https://seantfarr.github.io/Portfol
 
 ![](https://img.shields.io/badge/Tools-VS_Code-informational?style=flat&logo=Visualstudiocode&logoColor=white&color=blue)
 ![](https://img.shields.io/badge/Tools-Power_BI-informational?style=flat&logo=PowerBI&logoColor=white&color=yellow)
+![](https://img.shields.io/badge/Tools-Power_Apps-informational?style=flat&color=742774)
+![](https://img.shields.io/badge/Tools-Power_Automate-informational?style=flat&color=0066FF)
 ![](https://img.shields.io/badge/Tools-Tableau-informational?style=flat&logo=Tableau&logoColor=white&color=orange)
 ![](https://img.shields.io/badge/Media-GitHub-informational?style=flat&logo=Github&logoColor=white&color=blue)
 [![LinkedIn](https://img.shields.io/badge/Media-LinkedIn-informational?style=flat&logo=linkedin&logoColor=white&color=blue)](https://www.linkedin.com/in/sean-farr-462171135/)
