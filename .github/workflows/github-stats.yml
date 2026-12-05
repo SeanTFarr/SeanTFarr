@@ -23,7 +23,7 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.CARDS_TOKEN }}
 
       - name: Generate pin card - Maven_Market
         uses: readme-tools/github-readme-stats-action@v1
@@ -31,7 +31,7 @@ jobs:
           card: pin
           options: username=SeanTFarr&repo=Maven_Market
           path: profile/pin-market.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.CARDS_TOKEN }}
 
       - name: Generate pin card - Coffee_Analysis
         uses: readme-tools/github-readme-stats-action@v1
@@ -39,7 +39,7 @@ jobs:
           card: pin
           options: username=SeanTFarr&repo=Coffee_Analysis
           path: profile/pin-coffee.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.CARDS_TOKEN }}
 
       - name: Generate pin card - Crime_Predictions_In_Chicago
         uses: readme-tools/github-readme-stats-action@v1
@@ -47,7 +47,7 @@ jobs:
           card: pin
           options: username=SeanTFarr&repo=Crime_Predictions_In_Chicago
           path: profile/pin-crime.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.CARDS_TOKEN }}
 
       - name: Generate pin card - MechaCar_Statistical_Analysis
         uses: readme-tools/github-readme-stats-action@v1
@@ -55,7 +55,7 @@ jobs:
           card: pin
           options: username=SeanTFarr&repo=MechaCar_Statistical_Analysis
           path: profile/pin-mechacar.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.CARDS_TOKEN }}
 
       - name: Generate pin card - Amazon_Vine_Analysis
         uses: readme-tools/github-readme-stats-action@v1
@@ -63,7 +63,7 @@ jobs:
           card: pin
           options: username=SeanTFarr&repo=Amazon_Vine_Analysis
           path: profile/pin-amazon.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.CARDS_TOKEN }}
 
       - name: Generate pin card - Mapping_Earthquakes
         uses: readme-tools/github-readme-stats-action@v1
@@ -71,7 +71,16 @@ jobs:
           card: pin
           options: username=SeanTFarr&repo=Mapping_Earthquakes
           path: profile/pin-earthquakes.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.CARDS_TOKEN }}
+
+      - name: Keep last good card if generation failed
+        run: |
+          for f in profile/*.svg; do
+            if grep -q "Something went wrong" "$f"; then
+              echo "::warning::$f came back as an error card; keeping the last committed version"
+              git checkout HEAD -- "$f" 2>/dev/null || rm -f "$f"
+            fi
+          done
 
       - name: Commit cards
         run: |
