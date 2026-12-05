@@ -6,7 +6,8 @@
 ## ☕ A little about me...
 
 - was bitten by the data analytics bug a while back and hooked ever since
-- in 2022 completed a Data Analytics and Visualization course at UCF
+- completed a Data Analytics and Visualization course at UCF
+- used those skills to step into a BI Developer Analyst role, building Power BI dashboards and automating workflows with Power Apps and Power Automate
 - love to learn new things 
 - addicted to coffee!
 
@@ -38,7 +39,7 @@ More about me on my <a target="_blank" href="https://seantfarr.github.io/Portfol
 ![](https://img.shields.io/badge/Tools-Power_BI-informational?style=flat&logo=PowerBI&logoColor=white&color=yellow)
 ![](https://img.shields.io/badge/Tools-Tableau-informational?style=flat&logo=Tableau&logoColor=white&color=orange)
 ![](https://img.shields.io/badge/Media-GitHub-informational?style=flat&logo=Github&logoColor=white&color=blue)
-![](https://img.shields.io/badge/Media-LinkedIn-informational?style=flat&logo=linkedin&logoColor=white&color=blue)
+[![LinkedIn](https://img.shields.io/badge/Media-LinkedIn-informational?style=flat&logo=linkedin&logoColor=white&color=blue)](https://www.linkedin.com/in/sean-farr-462171135/)
 
 ![Metrics](./github-metrics.svg)
 
