@@ -13,18 +13,17 @@
 
 More about me on my <a target="_blank" href="https://seantfarr.github.io/Portfolio/">portfolio</a>
 
+## &#127836;My own projects
+
+[![Coffee Analysis](./profile/pin-coffee.svg)](https://github.com/SeanTFarr/Coffee_Analysis)
+[![Maven Market](./profile/pin-market.svg)](https://github.com/SeanTFarr/Maven_Market)
+
 ## &#129355;My favorite projects from the Data Bootcamp
 
 [![Crime Predictions in Chicago](./profile/pin-crime.svg)](https://github.com/SeanTFarr/Crime_Predictions_In_Chicago)
 [![MechaCar Statistical Analysis](./profile/pin-mechacar.svg)](https://github.com/SeanTFarr/MechaCar_Statistical_Analysis)
 [![Amazon Vine Analysis](./profile/pin-amazon.svg)](https://github.com/SeanTFarr/Amazon_Vine_Analysis)
 [![Mapping Earthquakes](./profile/pin-earthquakes.svg)](https://github.com/SeanTFarr/Mapping_Earthquakes)
-
-## &#127836;My own projects
-
-
-[![Pinned](./profile/pin-coffee.svg)](https://github.com/SeanTFarr/Coffee_Analysis)
-[![Pinned](./profile/pin-market.svg)](https://github.com/SeanTFarr/Maven_Market)
 
 
 ## 🔩 Technologies and Tools
