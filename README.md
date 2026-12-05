@@ -32,7 +32,7 @@ More about me on my <a target="_blank" href="https://seantfarr.github.io/Portfol
 ![](https://img.shields.io/badge/Code-MS%20SQL%20Server-informational?style=flat&logo=microsoftsqlserver&logoColor=white&color=darkblue)
 ![](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=yellow)
 ![](https://img.shields.io/badge/Code-HTML-informational?style=flat&logo=HTML5&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Low_Code_DB-QuickBase-informational?style=flat&logo=<Label>&logoColor=white&color=purple)
+![](https://img.shields.io/badge/Low_Code_DB-QuickBase-informational?style=flat&color=purple)
 
 ![](https://img.shields.io/badge/Tools-VS_Code-informational?style=flat&logo=Visualstudiocode&logoColor=white&color=blue)
 ![](https://img.shields.io/badge/Tools-Power_BI-informational?style=flat&logo=PowerBI&logoColor=white&color=yellow)
@@ -47,18 +47,3 @@ More about me on my <a target="_blank" href="https://seantfarr.github.io/Portfol
 <!-- ![Top Languages](./profile/top-langs.svg) -->
 
 &#128060;
-<!--
-**SeanTFarr/SeanTFarr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ... <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
-
-- 🌱 I’m currently learning ... :nut_and_bolt: :file_folder: :coffee: :ramen:
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
